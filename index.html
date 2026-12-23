@@ -5,20 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Wiktoria &amp; Michał — Nasza historia</title>
   <style>
-    :root {
-      --bg: #0c0d10;
-      --card: #16181f;
-      --text: #f5f5f7;
-      --muted: #a1a6b3;
-      --accent: #ff6b8b;
+       :root {
+      --bg: #ffe6ef;
+      --card: rgba(255, 255, 255, 0.86);
+      --text: #3b1d2a;
+      --muted: #7d4b60;
+      --accent: #e84a7f;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
       font-family: system-ui, -apple-system, sans-serif;
-      background: var(--bg);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 20% 20%, rgba(255, 182, 208, 0.45) 0, transparent 45%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cpath fill='%23ff7aa8' fill-opacity='0.16' d='M32 50l-2.3-2.1C18.5 37.8 12 32 12 24.8 12 19 16.5 14.5 22.3 14.5c3.3 0 6.5 1.5 8.6 4l1.1 1.3 1.1-1.3c2.1-2.5 5.3-4 8.6-4 5.8 0 10.3 4.5 10.3 10.3 0 7.2-6.5 13-17.7 23.1L32 50z'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: auto, 64px 64px;
       color: var(--text);
       line-height: 1.6;
     }
+    
     .lock {
       min-height: 100vh;
       display: grid;
